@@ -22,8 +22,10 @@ func Setup(cfg config.Config) *gin.Engine {
 	formatHandler := handler.NewFormatHandler(formatService)
 	conversionHandler := handler.NewConversionHandler(conversionService)
 
-	// Endpoints
-
+	// Health check endpoints
+	// liveness
+	// readiness
+	// health
 	router.GET("/health",healthHandler.CheckHealth)
 
 	api := router.Group("/api/v1")
